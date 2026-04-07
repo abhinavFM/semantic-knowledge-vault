@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-google-genai
+langchain-cohere
+langchain-text-splitters
+pinecone
+fastapi
+uvicorn
+python-dotenv
+pypdf
+youtube-transcript-api
+cohere
